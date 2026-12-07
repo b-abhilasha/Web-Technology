@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Profile</title>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <div id="nav_bar">
+            <a href="home.html" id="home">Home</a>
+            <a href="about_us.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="profile.html">Profile</a>
+        </div>
+        <div class="container_title">
+            <span>Profile Page</span>
+        </div>
+        <div class="container">
+            <div class="profile_left_panel">
+                <img src="images/profile.jpg" alt="profile_pic">
+                <input type="file" id="profile_pic" name="profile_pic">
+            </div>
+            <div class="profile_right_panel">
+                <label>First Name</label>
+                <input type="text" id="first_name" name="first_name">
+                <label>Last Name</label>
+                <input type="text" id="last_name" name="last_name">
+                <label>Address</label>
+                <textarea name="address" rows="5"></textarea>
+                <label>Phone</label>
+                <input type="number" name="phone" id="phone">
+                <label>Email</label>
+                <input type="email" name="email" id="email">
+                <label>Hobbies</label>
+                <input type="checkbox" name="interest[]" value="Reading"/>Reading
+                <input type="checkbox" name="interest[]" value="Hiking"/>Hiking
+                <input type="checkbox" name="interest[]" value="Traveling"/>Traveling
+            </div>
+        </div>
+    </body>
+</html>
